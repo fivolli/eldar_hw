@@ -1,0 +1,39 @@
+.user-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #000000;
+  border-radius: 14px;
+}
+
+.user-card__image {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #bfdbfe;
+}
+
+.user-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user-card__name {
+  margin: 0;
+  font-size: 20px;
+  color: #1e3a8a;
+}
+
+.user-card__field {
+  margin: 0;
+  font-size: 15px;
+  color: #334155;
+}
+
+.user-card__label {
+  font-weight: 600;
+  color: #0f172a;
+}
